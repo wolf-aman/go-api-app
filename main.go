@@ -9,9 +9,9 @@ import (
 func healthHandler(w http.ResponseWriter, r *http.Request) {
 	version := os.Getenv("APP_VERSION")
 	if version == "" {
-		version = "1.0.0"
+		version = "2.0.0"
 	}
-	json.NewEncoder(w).Encode(map[string]string{"status": "UP", "version": version})
+	json.NewEncoder(w).Encode(map[string]string{"status": "UP-v2", "version": version})
 }
 
 func main() {
